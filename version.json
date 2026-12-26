@@ -1,7 +1,7 @@
 {
   "latest": "15",
   "url": "https://github.com/Barkaris/workflow-studio-updates/releases/latest/download/EditorsWorkflowStudio-Setup.exe",
-  "sha256": "10a972e5858fde45557c33dfce1b5efb5fd44900e80b6032748c7a7ef7216a8d",
-  "size": 98562047,
-  "notes": "Downloads work again - the bundled yt-dlp was nine months old and YouTube had moved on.\nUpdates install themselves: when a new version is out, one button downloads it, checks it and restarts the app.\nActive footage: pick the shoot once and Rename, Proxies, Inspect and Sync all follow it.\nCamera cards are noticed the moment you plug them in.\nEvery copied file is verified byte for byte, and a bad copy is deleted rather than kept."
+  "sha256": "d6c48250c8490b4803f28c49cd3ac47730a410b971592cc143c4181d0429f740",
+  "size": 98564764,
+  "notes": "Downloads work again - the bundled yt-dlp was nine months old and YouTube had moved on.\nUpdates install themselves: when a new version is out, one button downloads it, checks it against a published checksum, and restarts the app.\nActive footage: pick the shoot once and Rename, Proxies, Inspect and Sync all follow it.\nCamera cards are noticed the moment you plug them in.\nEvery copied file is verified byte for byte, and a bad copy is deleted rather than kept."
 }
